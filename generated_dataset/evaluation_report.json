@@ -1,0 +1,299 @@
+{
+  "overall_accuracy_percent": 83.33,
+  "total_tasks": 30,
+  "total_correct": 25,
+  "breakdown": {
+    "easy": {
+      "correct": 10,
+      "total": 10
+    },
+    "medium": {
+      "correct": 10,
+      "total": 10
+    },
+    "hard": {
+      "correct": 5,
+      "total": 10
+    },
+    "extremum_identification": {
+      "correct": 12,
+      "total": 15
+    },
+    "visual_arithmetic": {
+      "correct": 13,
+      "total": 15
+    }
+  },
+  "detailed_results": [
+    {
+      "task_id": "01_max",
+      "difficulty": "easy",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Mar",
+      "model_prediction": "Mar",
+      "passed": true
+    },
+    {
+      "task_id": "01_diff",
+      "difficulty": "easy",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "60",
+      "model_prediction": "60",
+      "passed": true
+    },
+    {
+      "task_id": "02_max",
+      "difficulty": "easy",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Team Beta",
+      "model_prediction": "Team Beta",
+      "passed": true
+    },
+    {
+      "task_id": "02_diff",
+      "difficulty": "easy",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "70",
+      "model_prediction": "70",
+      "passed": true
+    },
+    {
+      "task_id": "03_max",
+      "difficulty": "easy",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Q2",
+      "model_prediction": "Q2",
+      "passed": true
+    },
+    {
+      "task_id": "03_diff",
+      "difficulty": "easy",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "50",
+      "model_prediction": "50",
+      "passed": true
+    },
+    {
+      "task_id": "04_max",
+      "difficulty": "easy",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Apr",
+      "model_prediction": "Apr",
+      "passed": true
+    },
+    {
+      "task_id": "04_diff",
+      "difficulty": "easy",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "70",
+      "model_prediction": "70",
+      "passed": true
+    },
+    {
+      "task_id": "05_max",
+      "difficulty": "easy",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "May",
+      "model_prediction": "May",
+      "passed": true
+    },
+    {
+      "task_id": "05_diff",
+      "difficulty": "easy",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "70",
+      "model_prediction": "70",
+      "passed": true
+    },
+    {
+      "task_id": "06_max",
+      "difficulty": "medium",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Team Alpha",
+      "model_prediction": "Team Alpha",
+      "passed": true
+    },
+    {
+      "task_id": "06_diff",
+      "difficulty": "medium",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "11",
+      "model_prediction": "11",
+      "passed": true
+    },
+    {
+      "task_id": "07_max",
+      "difficulty": "medium",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Q3",
+      "model_prediction": "Q3",
+      "passed": true
+    },
+    {
+      "task_id": "07_diff",
+      "difficulty": "medium",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "13",
+      "model_prediction": "13",
+      "passed": true
+    },
+    {
+      "task_id": "08_max",
+      "difficulty": "medium",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "South",
+      "model_prediction": "South",
+      "passed": true
+    },
+    {
+      "task_id": "08_diff",
+      "difficulty": "medium",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "2",
+      "model_prediction": "2",
+      "passed": true
+    },
+    {
+      "task_id": "09_max",
+      "difficulty": "medium",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "South",
+      "model_prediction": "South",
+      "passed": true
+    },
+    {
+      "task_id": "09_diff",
+      "difficulty": "medium",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "6",
+      "model_prediction": "6",
+      "passed": true
+    },
+    {
+      "task_id": "10_max",
+      "difficulty": "medium",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Jan",
+      "model_prediction": "Jan",
+      "passed": true
+    },
+    {
+      "task_id": "10_diff",
+      "difficulty": "medium",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "16",
+      "model_prediction": "16",
+      "passed": true
+    },
+    {
+      "task_id": "11_max",
+      "difficulty": "hard",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Q1",
+      "model_prediction": "Q1",
+      "passed": true
+    },
+    {
+      "task_id": "11_diff",
+      "difficulty": "hard",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "6",
+      "model_prediction": "6",
+      "passed": true
+    },
+    {
+      "task_id": "12_max",
+      "difficulty": "hard",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "West",
+      "model_prediction": "Off_By_One_Error",
+      "passed": false
+    },
+    {
+      "task_id": "12_diff",
+      "difficulty": "hard",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "5",
+      "model_prediction": "Off_By_One_Error",
+      "passed": false
+    },
+    {
+      "task_id": "13_max",
+      "difficulty": "hard",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Team Delta",
+      "model_prediction": "Team Delta",
+      "passed": true
+    },
+    {
+      "task_id": "13_diff",
+      "difficulty": "hard",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "5",
+      "model_prediction": "5",
+      "passed": true
+    },
+    {
+      "task_id": "14_max",
+      "difficulty": "hard",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "Q2",
+      "model_prediction": "Off_By_One_Error",
+      "passed": false
+    },
+    {
+      "task_id": "14_diff",
+      "difficulty": "hard",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "5",
+      "model_prediction": "Off_By_One_Error",
+      "passed": false
+    },
+    {
+      "task_id": "15_max",
+      "difficulty": "hard",
+      "reasoning_type": "extremum_identification",
+      "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
+      "ground_truth": "May",
+      "model_prediction": "Off_By_One_Error",
+      "passed": false
+    },
+    {
+      "task_id": "15_diff",
+      "difficulty": "hard",
+      "reasoning_type": "visual_arithmetic",
+      "question": "What is the exact numerical difference between the highest bar and the lowest bar? Reply with ONLY a single number.",
+      "ground_truth": "6",
+      "model_prediction": "6",
+      "passed": true
+    }
+  ]
+}
