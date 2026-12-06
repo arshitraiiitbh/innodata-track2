@@ -9,18 +9,18 @@ os.makedirs(IMAGES_DIR, exist_ok=True)
 
 CATEGORIES_POOL = [
     ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
-    ["Prod A", "Prod B", "Prod C", "Prod D", "Prod E"],
-    ["North", "South", "East", "West", "Central"],
-    ["Team Alpha", "Team Beta", "Team Gamma", "Team Delta", "Team Omega"],
-    ["Q1", "Q2", "Q3", "Q4"]
+    ["C Prog", "Linear Alg", "Basic Elect", "Eng. Graphics", "Real Anal"],
+    ["CodeChef", "Codeforces", "Arrays", "Loops", "Pointers"],
+    ["Unnati", "Akshar", "Blender", "Canva", "Capcut"],
+    ["Classes", "Lab", "Mess", "Study"],
 ]
 
 TITLES_POOL = [
-    "Monthly Revenue (in $K)",
-    "Units Sold by Category",
-    "Regional Performance Score",
-    "Sprint Points Completed",
-    "Quarterly Active Users (in Thousands)"
+    "Weekly Study Hours by Topic",
+    "Practice Problems Solved",
+    "Weekly Focus Time",
+    "Subject Readiness Score",
+    "Module Completion Index",
 ]
 
 COLORS_POOL = [
@@ -35,7 +35,7 @@ def generate_sample(sample_id: int, difficulty: str):
     colors = random.choice(COLORS_POOL)
 
     if difficulty == "easy":
-        values = random.sample(range(15, 95, 10), len(categories))
+        values = random.sample(range(20, 100, 10), len(categories))
         show_labels = True
         rotate_x = 0
     elif difficulty == "medium":
@@ -49,7 +49,7 @@ def generate_sample(sample_id: int, difficulty: str):
         base = random.randint(50, 80)
         values = [base + i for i in random.sample(range(-3, 4), len(categories))]
         show_labels = False
-        rotate_x = 35
+        rotate_x = 40
 
     fig, ax = plt.subplots(figsize=(7, 4.5), dpi=150)
     bars = ax.bar(categories, values, color=colors[:len(categories)], edgecolor="black", linewidth=0.7)

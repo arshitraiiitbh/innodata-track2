@@ -26,7 +26,7 @@
       {
         "task_id": "02_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Team Beta",
+        "ground_truth": "Akshar",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -45,7 +45,7 @@
       {
         "task_id": "03_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Q2",
+        "ground_truth": "Lab",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -102,7 +102,7 @@
       {
         "task_id": "06_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Team Alpha",
+        "ground_truth": "Unnati",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -121,7 +121,7 @@
       {
         "task_id": "07_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Q3",
+        "ground_truth": "Mess",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -140,7 +140,7 @@
       {
         "task_id": "08_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "South",
+        "ground_truth": "Codeforces",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -159,7 +159,7 @@
       {
         "task_id": "09_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "South",
+        "ground_truth": "Codeforces",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -197,7 +197,7 @@
       {
         "task_id": "11_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Q1",
+        "ground_truth": "Classes",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -216,7 +216,7 @@
       {
         "task_id": "12_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "West",
+        "ground_truth": "Loops",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -235,7 +235,7 @@
       {
         "task_id": "13_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Team Delta",
+        "ground_truth": "Canva",
         "reasoning_type": "extremum_identification"
       },
       {
@@ -254,7 +254,7 @@
       {
         "task_id": "14_max",
         "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-        "ground_truth": "Q2",
+        "ground_truth": "Lab",
         "reasoning_type": "extremum_identification"
       },
       {

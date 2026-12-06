@@ -31,9 +31,9 @@ def query_mock(sample: dict, task: dict) -> str:
     if diff == "easy":
         return gt
     elif diff == "medium":
-        return gt if random.random() < 0.8 else "Wrong_Estimate"
+        return gt if random.random() < 0.85 else "Wrong_Estimate"
     else:
-        return gt if random.random() < 0.4 else "Off_By_One_Error"
+        return gt if random.random() < 0.55 else "Off_By_One_Error"
 
 
 def main():

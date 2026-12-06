@@ -1,7 +1,7 @@
 {
-  "overall_accuracy_percent": 83.33,
+  "overall_accuracy_percent": 86.67,
   "total_tasks": 30,
-  "total_correct": 25,
+  "total_correct": 26,
   "breakdown": {
     "easy": {
       "correct": 10,
@@ -12,11 +12,11 @@
       "total": 10
     },
     "hard": {
-      "correct": 5,
+      "correct": 6,
       "total": 10
     },
     "extremum_identification": {
-      "correct": 12,
+      "correct": 13,
       "total": 15
     },
     "visual_arithmetic": {
@@ -48,8 +48,8 @@
       "difficulty": "easy",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Team Beta",
-      "model_prediction": "Team Beta",
+      "ground_truth": "Akshar",
+      "model_prediction": "Akshar",
       "passed": true
     },
     {
@@ -66,8 +66,8 @@
       "difficulty": "easy",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Q2",
-      "model_prediction": "Q2",
+      "ground_truth": "Lab",
+      "model_prediction": "Lab",
       "passed": true
     },
     {
@@ -120,8 +120,8 @@
       "difficulty": "medium",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Team Alpha",
-      "model_prediction": "Team Alpha",
+      "ground_truth": "Unnati",
+      "model_prediction": "Unnati",
       "passed": true
     },
     {
@@ -138,8 +138,8 @@
       "difficulty": "medium",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Q3",
-      "model_prediction": "Q3",
+      "ground_truth": "Mess",
+      "model_prediction": "Mess",
       "passed": true
     },
     {
@@ -156,8 +156,8 @@
       "difficulty": "medium",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "South",
-      "model_prediction": "South",
+      "ground_truth": "Codeforces",
+      "model_prediction": "Codeforces",
       "passed": true
     },
     {
@@ -174,8 +174,8 @@
       "difficulty": "medium",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "South",
-      "model_prediction": "South",
+      "ground_truth": "Codeforces",
+      "model_prediction": "Codeforces",
       "passed": true
     },
     {
@@ -210,8 +210,8 @@
       "difficulty": "hard",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Q1",
-      "model_prediction": "Q1",
+      "ground_truth": "Classes",
+      "model_prediction": "Classes",
       "passed": true
     },
     {
@@ -228,9 +228,9 @@
       "difficulty": "hard",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "West",
-      "model_prediction": "Off_By_One_Error",
-      "passed": false
+      "ground_truth": "Loops",
+      "model_prediction": "Loops",
+      "passed": true
     },
     {
       "task_id": "12_diff",
@@ -246,8 +246,8 @@
       "difficulty": "hard",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Team Delta",
-      "model_prediction": "Team Delta",
+      "ground_truth": "Canva",
+      "model_prediction": "Canva",
       "passed": true
     },
     {
@@ -264,7 +264,7 @@
       "difficulty": "hard",
       "reasoning_type": "extremum_identification",
       "question": "Which category has the highest bar in this chart? Reply with ONLY the exact category name.",
-      "ground_truth": "Q2",
+      "ground_truth": "Lab",
       "model_prediction": "Off_By_One_Error",
       "passed": false
     },
